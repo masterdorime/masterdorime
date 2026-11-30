@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29",
+  "fetchedAt": "2026-11-30",
   "profile": {
     "login": "masterdorime",
     "name": null,
@@ -1475,6 +1475,10 @@
       {
         "date": "2026-11-29",
         "count": 1
+      },
+      {
+        "date": "2026-11-30",
+        "count": 0
       }
     ]
   },
@@ -1482,7 +1486,7 @@
     {
       "name": "JavaScript",
       "bytes": 5821629,
-      "pct": 46
+      "pct": 45
     },
     {
       "name": "HTML",
@@ -1506,8 +1510,8 @@
     },
     {
       "name": "C#",
-      "bytes": 544936,
-      "pct": 4
+      "bytes": 581247,
+      "pct": 5
     },
     {
       "name": "Rust",
@@ -1517,7 +1521,7 @@
     {
       "name": "CSS",
       "bytes": 320121,
-      "pct": 3
+      "pct": 2
     },
     {
       "name": "GDScript",
@@ -1532,6 +1536,11 @@
     {
       "name": "HLSL",
       "bytes": 18658,
+      "pct": 0
+    },
+    {
+      "name": "Wolfram Language",
+      "bytes": 15479,
       "pct": 0
     },
     {
@@ -1559,12 +1568,15 @@
     {
       "name": "Waifu-terbang",
       "description": null,
-      "language": null,
+      "language": "C#",
       "topics": [],
       "stars": 0,
-      "pushedAt": "2026-11-29T14:30:50Z",
+      "pushedAt": "2026-11-29T17:50:26Z",
       "homepage": null,
-      "languages": {}
+      "languages": {
+        "C#": 36311,
+        "Wolfram Language": 15479
+      }
     },
     {
       "name": "Pyroscan",
