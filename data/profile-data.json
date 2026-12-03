@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02",
+  "fetchedAt": "2026-12-03",
   "profile": {
     "login": "masterdorime",
     "name": null,
@@ -1487,6 +1487,10 @@
       {
         "date": "2026-12-02",
         "count": 0
+      },
+      {
+        "date": "2026-12-03",
+        "count": 0
       }
     ]
   },
@@ -1518,7 +1522,7 @@
     },
     {
       "name": "C#",
-      "bytes": 641176,
+      "bytes": 699841,
       "pct": 5
     },
     {
@@ -1552,6 +1556,11 @@
       "pct": 0
     },
     {
+      "name": "PowerShell",
+      "bytes": 3704,
+      "pct": 0
+    },
+    {
       "name": "Inno Setup",
       "bytes": 3180,
       "pct": 0
@@ -1559,11 +1568,6 @@
     {
       "name": "Shell",
       "bytes": 2542,
-      "pct": 0
-    },
-    {
-      "name": "PowerShell",
-      "bytes": 2325,
       "pct": 0
     },
     {
@@ -1579,11 +1583,12 @@
       "language": "C#",
       "topics": [],
       "stars": 0,
-      "pushedAt": "2026-12-01T11:39:32Z",
+      "pushedAt": "2026-12-02T17:37:38Z",
       "homepage": null,
       "languages": {
-        "C#": 96240,
-        "Wolfram Language": 15479
+        "C#": 154905,
+        "Wolfram Language": 15479,
+        "PowerShell": 1379
       }
     },
     {
