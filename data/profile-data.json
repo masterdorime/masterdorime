@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05",
+  "fetchedAt": "2026-12-06",
   "profile": {
     "login": "masterdorime",
     "name": null,
@@ -12,38 +12,10 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/319055609?v=4"
   },
   "contributions": {
-    "total": 646,
-    "activeDays": 72,
+    "total": 707,
+    "activeDays": 77,
     "busiestDay": 50,
     "days": [
-      {
-        "date": "2025-11-30",
-        "count": 0
-      },
-      {
-        "date": "2025-12-01",
-        "count": 0
-      },
-      {
-        "date": "2025-12-02",
-        "count": 0
-      },
-      {
-        "date": "2025-12-03",
-        "count": 0
-      },
-      {
-        "date": "2025-12-04",
-        "count": 0
-      },
-      {
-        "date": "2025-12-05",
-        "count": 0
-      },
-      {
-        "date": "2025-12-06",
-        "count": 0
-      },
       {
         "date": "2025-12-07",
         "count": 0
@@ -1486,19 +1458,23 @@
       },
       {
         "date": "2026-12-02",
-        "count": 0
+        "count": 6
       },
       {
         "date": "2026-12-03",
-        "count": 0
+        "count": 18
       },
       {
         "date": "2026-12-04",
-        "count": 0
+        "count": 12
       },
       {
         "date": "2026-12-05",
-        "count": 0
+        "count": 9
+      },
+      {
+        "date": "2026-12-06",
+        "count": 16
       }
     ]
   },
@@ -1506,32 +1482,32 @@
     {
       "name": "JavaScript",
       "bytes": 5821629,
-      "pct": 45
+      "pct": 42
     },
     {
       "name": "HTML",
       "bytes": 2025781,
-      "pct": 16
+      "pct": 15
+    },
+    {
+      "name": "C#",
+      "bytes": 1418064,
+      "pct": 10
     },
     {
       "name": "ShaderLab",
-      "bytes": 1286306,
+      "bytes": 1387667,
       "pct": 10
     },
     {
       "name": "TypeScript",
       "bytes": 1149866,
-      "pct": 9
+      "pct": 8
     },
     {
       "name": "Python",
       "bytes": 1041482,
       "pct": 8
-    },
-    {
-      "name": "C#",
-      "bytes": 761772,
-      "pct": 6
     },
     {
       "name": "Rust",
@@ -1549,13 +1525,13 @@
       "pct": 1
     },
     {
-      "name": "PLpgSQL",
-      "bytes": 31497,
+      "name": "HLSL",
+      "bytes": 38631,
       "pct": 0
     },
     {
-      "name": "HLSL",
-      "bytes": 18658,
+      "name": "PLpgSQL",
+      "bytes": 31497,
       "pct": 0
     },
     {
@@ -1586,11 +1562,12 @@
       "language": "C#",
       "topics": [],
       "stars": 0,
-      "pushedAt": "2026-12-05T13:29:42Z",
+      "pushedAt": "2026-12-06T14:34:38Z",
       "homepage": null,
       "languages": {
-        "C#": 216836,
-        "ShaderLab": 1582,
+        "C#": 873128,
+        "ShaderLab": 102943,
+        "HLSL": 19973,
         "PowerShell": 1379
       }
     },
