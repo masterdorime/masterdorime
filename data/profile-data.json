@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17",
+  "fetchedAt": "2026-12-18",
   "profile": {
     "login": "masterdorime",
     "name": null,
@@ -8,12 +8,12 @@
     "twitter_username": "tristanerdd",
     "followers": 3,
     "following": 3,
-    "public_repos": 14,
+    "public_repos": 15,
     "avatar_url": "https://avatars.githubusercontent.com/u/319055609?v=4"
   },
   "contributions": {
-    "total": 710,
-    "activeDays": 78,
+    "total": 717,
+    "activeDays": 79,
     "busiestDay": 50,
     "days": [
       {
@@ -1491,24 +1491,28 @@
       {
         "date": "2026-12-17",
         "count": 0
+      },
+      {
+        "date": "2026-12-18",
+        "count": 7
       }
     ]
   },
   "languages": [
     {
       "name": "JavaScript",
-      "bytes": 5821629,
-      "pct": 42
+      "bytes": 6058991,
+      "pct": 43
     },
     {
       "name": "HTML",
-      "bytes": 2025781,
-      "pct": 15
+      "bytes": 2026758,
+      "pct": 14
     },
     {
       "name": "C#",
       "bytes": 1460200,
-      "pct": 11
+      "pct": 10
     },
     {
       "name": "ShaderLab",
@@ -1523,17 +1527,17 @@
     {
       "name": "Python",
       "bytes": 1041482,
-      "pct": 8
+      "pct": 7
+    },
+    {
+      "name": "CSS",
+      "bytes": 418288,
+      "pct": 3
     },
     {
       "name": "Rust",
       "bytes": 370316,
       "pct": 3
-    },
-    {
-      "name": "CSS",
-      "bytes": 320121,
-      "pct": 2
     },
     {
       "name": "GDScript",
@@ -1572,6 +1576,20 @@
     }
   ],
   "repos": [
+    {
+      "name": "beyond-gasoline",
+      "description": "Presentasi interaktif elektrokimia di balik mobil hidrogen",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "pushedAt": "2026-12-18T09:56:10Z",
+      "homepage": "https://masterdorime.github.io/beyond-gasoline/",
+      "languages": {
+        "JavaScript": 237362,
+        "CSS": 98167,
+        "HTML": 977
+      }
+    },
     {
       "name": "Waifu-terbang",
       "description": null,
